@@ -1,0 +1,33 @@
+{
+ "repo": "200-macao-apis-for-agents-by-agentpopulation",
+ "title": "Macao API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 208,
+ "unique_urls": 208,
+ "services": 2,
+ "formats": {
+  "json": 208
+ },
+ "categories": {
+  "Government & Open Data": 202,
+  "Transport & Mobility": 6
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-20"
+ },
+ "selection_rule": "rows where `country` is `MO` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Macao_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 208
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
